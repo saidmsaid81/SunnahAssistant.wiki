@@ -2,7 +2,7 @@
 <html>
 <body>
 <p><strong>Privacy Policy</strong> </p>
-<p>This policy is effective as of app version 1.0.3 </p>
+<p>This policy is effective as of 29th December 2022 </p>
 <p><strong>Summary</strong> </p>
 <ul>
     <li>The app is ad-supported and the ads are from Google Admob. If you don't want ads you can use our open source version of the app but it should be noted that the open source version has <strong>limited features.</strong> Download the ad-free open source version with limited features on <a href="https://github.com/saidmsaid81/SunnahAssistant/releases">Github</a>.</li>
